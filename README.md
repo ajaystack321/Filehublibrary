@@ -70,3 +70,10 @@ FileHub/
 - Bootstrap 5.3.3, Bootstrap Icons, PDF.js and JSZip are loaded from CDNs.
 - The 100 MB value is a visual reference, not an enforced storage quota.
 - Browser storage availability and quota depend on the user's browser.
+
+
+## Install on Android (PWA)
+
+The site includes a web app manifest, app icons and a service worker. Deploy it to HTTPS (Vercel provides HTTPS), then open the deployed URL in **Google Chrome on Android**. If the browser shows the **Install app** button inside FileHub, tap it. Otherwise open Chrome's three-dot menu and choose **Install app** or **Add to Home screen**. The install option is controlled by Chrome and may take a short visit to appear.
+
+The PWA caches the app shell for quicker repeat visits and basic offline loading. Uploaded documents remain in that browser's IndexedDB; they are not synchronized between devices.
